@@ -60,6 +60,23 @@ echo "Hello, World!"
 $func function_name() {
       #-- you'r code here
 }
+
+# If , else , elif
+
+if bsh; condition:
+   #-- you'r code here
+elif bsh; condition:
+   #-- you'r code here
+else bsh:
+   #-- you"r code here
+
+# for
+$for #-- you'r code here
+
+# while
+
+loops condition:
+      #-- you'r code here
 ```
 
 ---

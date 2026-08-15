@@ -49,8 +49,17 @@ Bashell allows you to expand its core capabilities using external modules withou
 Here is a quick look at how Bashell looks compared to standard programming. It uses a hybrid Bash/Batch feeling but behaves like a real programming language:
 
 ```bash
-set bsh.var; a = "helloworld"
-echo a
+
+# var
+set bsh.var; variable_name = value
+
+# Hello World / console message
+echo "Hello, World!"
+
+# function
+$func function_name() {
+      #-- you'r code here
+}
 ```
 
 ---

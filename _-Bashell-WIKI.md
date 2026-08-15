@@ -31,11 +31,11 @@ Bashell allows you to expand its core capabilities using external modules withou
 
 * **To install a module or API:**
   ```bash
-  bashell install module_name
+  bsh install https//github.com/repository_module_link
   ```
 * **To remove a module:**
   ```bash
-  bashell remove module_name
+  bsh uninstall module_name
   ```
 * **To list all active modules:**
   ```bash
@@ -49,15 +49,8 @@ Bashell allows you to expand its core capabilities using external modules withou
 Here is a quick look at how Bashell looks compared to standard programming. It uses a hybrid Bash/Batch feeling but behaves like a real programming language:
 
 ```bash
-# Declaring a variable and looping (Bashell Syntax Example)
-SET my_count = 10
-
-FOR i IN 1..\$my_count DO
-    ECHO "Running loop step: \$i"
-    IF \$i == 5 THEN
-        ECHO "Halfway there!"
-    FI
-DONE
+set bsh.var; a = "helloworld"
+echo a
 ```
 
 ---

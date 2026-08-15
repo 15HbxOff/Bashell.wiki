@@ -23,7 +23,7 @@ Bashell comes with a built-in Command Line Interface (CLI) to run your code and 
 ### Running a script
 To execute a `.bashell` (or your custom extension) script, open your terminal and run:
 ```bash
-bashell run script.bashell
+bsh run script.bsh
 ```
 
 ### Module & API Management
@@ -39,7 +39,7 @@ Bashell allows you to expand its core capabilities using external modules withou
   ```
 * **To list all active modules:**
   ```bash
-  bashell list
+  bsh list
   ```
 
 ---
